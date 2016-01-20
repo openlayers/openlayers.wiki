@@ -113,6 +113,10 @@ Attach the `.zip` archive created above to the release page.
 
 Move all open issues that are in the current milestone to the next one if needed. Close out the milestone and create a milestone for the next release.
 
+### Twitter
+
+Tweet with the openlayers account, something like: "OpenLayers v3.12.0 is out! Thanks to everyone who contributed. https://github.com/openlayers/ol3/releases/tag/v3.1.0"
+
 ### Notes
 
 <a name="race-condition"></a>
