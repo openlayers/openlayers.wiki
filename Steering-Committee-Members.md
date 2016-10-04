@@ -1,6 +1,6 @@
 # Current Steering Committee Members
 
-*see original [OL2 document](https://trac.osgeo.org/openlayers/wiki/SteeringCommitteeMembers)*
+*(see original [OL2 document](https://trac.osgeo.org/openlayers/wiki/SteeringCommitteeMembers))*
 
 All members of the SteeringCommittee are listed below. Members are encouraged to add a brief self-description.
 
