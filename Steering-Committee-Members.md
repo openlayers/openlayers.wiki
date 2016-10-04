@@ -13,9 +13,9 @@ Tim contributes from the ​boonies. He has been developing custom web mapping a
 
 * **Bart van den Eijnden** ([bartvde](https://github.com/bartvde)) -- Bart is passionate about open source and open standards. He is a contributor to several front-end libraries such as OpenLayers and GeoExt. He is also a power user of server packages such as MapServer and GeoServer. In 2005 Bart started his own consultancy focussing on open source geospatial in The Netherlands, working mainly as a contractor to the Dutch Ministry of Transport, Public Works and Water Management. In 2011 Bart joined OpenGeo.
 
-* **Chris Schmidt** (crschmidt) hadn't even used the Google Maps API until 6 months before he helped release OpenLayers. Now enjoys cartography and long walks on the beach, alongside debugging Javascript and creating new and innovative ways to confuse browsers into doing what he tells them to.
+* **Chris Schmidt** ([crschmidt](https://github.com/crschmidt)) hadn't even used the Google Maps API until 6 months before he helped release OpenLayers. Now enjoys cartography and long walks on the beach, alongside debugging Javascript and creating new and innovative ways to confuse browsers into doing what he tells them to.
 
-* **Paul Spencer** (pagameba) 
+* **Paul Spencer** ([pagameba](https://github.com/pagameba)) 
 Paul ( ​DM Solutions Group ) is a long time (at least long in this industry) developer of open source web mapping stuff, originally working with ​MapServer to build ​MapLab. Projects since then include ​Chameleon, ​ka-Map, ​ms4w, ​OpenEV, and more recently on ​MapGuide.
 
 # Steering Committee Alumni
