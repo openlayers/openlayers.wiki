@@ -20,7 +20,7 @@ Paul ( ​DM Solutions Group ) is a long time (at least long in this industry) d
 
 # Steering Committee Alumni
 
-* **Erik Uzureau** ([euzuro](https://github.com/euzuro)
+* **Erik Uzureau** ([euzuro](https://github.com/euzuro))
 Erik participated in the OpenLayers project as a developer thanks to the generous support of ​MetaCarta from 2006-2009, and continues to follow the project from a distance.
 
 * **Schuyler Erle** ([schuyler](https://github.com/schuyler)) is a long time Free Software hacker. He's cowritten a couple books on digital cartography. He began developing OpenLayers for MetaCarta. Schuyler is generally regarded as the loose cannon on deck.
