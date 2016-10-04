@@ -1,5 +1,7 @@
 # Current Steering Committee Members
 
+*see original [OL2 document](https://trac.osgeo.org/openlayers/wiki/SteeringCommitteeMembers)*
+
 All members of the SteeringCommittee are listed below. Members are encouraged to add a brief self-description.
 
 * **Andreas Hocevar** (ahocevar) first showed up on the OpenLayers radar while helping with the integration of OpenLayers into ​MapBuilder in 2006. Since then, he has been contributing improvements to vector rendering and styling, support for commercial mapping APIs, performance improvements, and more. He lives in ​Graz, Austria, and is a member of ​OpenGeo
