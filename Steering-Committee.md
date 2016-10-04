@@ -1,6 +1,6 @@
 # OpenLayers Project Steering Committee (PSC)
 
-*see original [OL2 document](https://trac.osgeo.org/openlayers/wiki/SteeringCommittee)*
+*(see original [OL2 document](https://trac.osgeo.org/openlayers/wiki/SteeringCommittee))*
 
 ## Summary
 
