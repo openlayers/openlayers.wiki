@@ -37,4 +37,4 @@ Changing the License for the project or repositories
 
 ## Members
 
-For an updated committee membership list, see SteeringCommitteeMembers.
+For an updated committee membership list, see [Steering Committee Members](Steering-Committee-Members).
