@@ -1,5 +1,3 @@
-This document is a work in progress.  When it is finalized, it should be included as a doc within the repository itself.
-
 ### Run unit tests
 Start with running unit tests in IE9 (with open developer console), IE10, IE11, Edge, latest Safari, latest Chrome and latest Firefox and make sure all tests pass before the release process is started
 
