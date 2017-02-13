@@ -46,6 +46,22 @@ E.g.
     git add package.json
     git commit -m 'Update package version to 3.1.0'
 
+### Update `package.json` for the ol package
+
+Update the beta version number in `package/package.json` to reflect the target release.  Create a commit for this change as well.
+
+E.g.
+```json
+{
+  "name": "ol",
+  "version": "3.1.0-beta.1"
+}
+```
+
+    git add package/package.json
+    git commit -m 'Update ol package version to 3.1.0-beta.1'
+
+
 ### Merge the release branch
 
 Create a pull request and merge the release branch.  This allows for any final review of upgrade notes or other parts of the changelog.
@@ -65,6 +81,14 @@ Tag the release.  In a working copy of the openlayers/ol3 repo:
 Run the `publish.sh` task with the version number as specified in the `package.json` (without the "v" prefix).  The `publish.sh` script makes sure that the tag name and the version in `package.json` for that tag match. This implies you have an npm user account which has the correct permissions.
 
     ./tasks/publish.sh 3.1.0
+
+### Publish the ol package to npm
+
+Run the make target for creating the package, and publish the package to npm.  This implies you have an npm user account which has the correct permissions.
+
+    make package
+    cd build/package
+    npm publish
 
 ### Update website
 
