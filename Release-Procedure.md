@@ -131,7 +131,10 @@ Move all open issues that are in the current milestone to the next one if needed
 
 ### Twitter
 
-Tweet with the openlayers account, something like: "OpenLayers v3.12.0 is out! Thanks to everyone who contributed. https://github.com/openlayers/openlayers/releases/tag/v3.1.0"
+Tweet with the openlayers account, something like:
+```
+OpenLayers v3.12.0 is out! Thanks to everyone who contributed. https://github.com/openlayers/openlayers/releases/tag/v3.1.0
+```
 
 ### Notes
 
