@@ -1,1 +1,1 @@
-Replaced with https://github.com/openlayers/ol3/blob/master/CONTRIBUTING.md
+Replaced with https://github.com/openlayers/openlayers/blob/master/CONTRIBUTING.md
