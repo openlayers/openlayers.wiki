@@ -53,18 +53,9 @@ Tag the release.  In a working copy of the openlayers/openlayers repo:
 
 ### Publish to npm
 
-**DON'T DO THIS RIGHT NOW**
-
 Run the `publish.sh` task with the version number as specified in the `package.json` (without the "v" prefix).  The `publish.sh` script makes sure that the tag name and the version in `package.json` for that tag match. This implies you have an npm user account which has the correct permissions.
 
     ./tasks/publish.sh 3.1.0
-
-**DO THIS INSTEAD**
-
-Publish the ol package:
-
-    cd src/ol
-    npm publish
 
 ### Update website
 
