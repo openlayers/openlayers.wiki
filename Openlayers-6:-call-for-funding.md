@@ -32,3 +32,5 @@ If you are a user of Openlayers, if this library is important to your business, 
 So please donate to the Openlayers association, make sure your services provider contributes to Openlayers with contributors and frequent contributions, subscribe to Openlayers maintenance packages or get your development team involved in the community. Our goal is to match Swisstopo’s grant, i.e. that the broad community contributes up to 150kUSD!
 
 For more information about this call for funding, please contact by mail: ol6-funding@googlegroups.com
+
+![Status funding](https://docs.google.com/spreadsheets/d/e/2PACX-1vQIK1aPIvn8JCbJbv3V0DaJf21WdSGh4dDgvSxsbHx4PmDX8UIdT41uzJj-MKGHAWQKzYOQ--ZmagBY/pubchart?oid=1637194985&format=image)
