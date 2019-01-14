@@ -33,4 +33,6 @@ So please donate to the Openlayers association, make sure your services provider
 
 For more information about this call for funding, please contact by mail: ol6-funding@googlegroups.com
 
-![Status funding](https://docs.google.com/spreadsheets/d/e/2PACX-1vQIK1aPIvn8JCbJbv3V0DaJf21WdSGh4dDgvSxsbHx4PmDX8UIdT41uzJj-MKGHAWQKzYOQ--ZmagBY/pubchart?oid=1637194985&format=image)
+<p align="center">
+<img width="349" height="372" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIK1aPIvn8JCbJbv3V0DaJf21WdSGh4dDgvSxsbHx4PmDX8UIdT41uzJj-MKGHAWQKzYOQ--ZmagBY/pubchart?oid=1637194985&format=image">
+</p>
