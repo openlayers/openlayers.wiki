@@ -37,6 +37,8 @@ For more information about this call for funding, please contact by mail: ol6-fu
 <img width="349" height="372" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQIK1aPIvn8JCbJbv3V0DaJf21WdSGh4dDgvSxsbHx4PmDX8UIdT41uzJj-MKGHAWQKzYOQ--ZmagBY/pubchart?oid=1637194985&format=image">
 </p>
 
+## THANK YOU
+
 We would like to thank our sponsors for participating to this call for funding. Their commitment is of great help and very appreciated. THANK YOU!
 
 * [swisstopo](https://www.swisstopo.admin.ch/)
