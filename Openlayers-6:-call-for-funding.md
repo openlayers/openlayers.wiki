@@ -41,4 +41,5 @@ We would like to thank our sponsors for participating to this call for funding. 
 
 * [swisstopo](https://www.swisstopo.admin.ch/)
 * [Landesamt für Digitalisierung,  Breitband und Vermessung Bayern](https://www.ldbv.bayern.de/)
+* [Gaia3D](http://www.gaia3d.com) USD 1,000
 * [ALTA](https://www.alta.is/)
