@@ -40,5 +40,5 @@ For more information about this call for funding, please contact by mail: ol6-fu
 We would like to thank our sponsors for participating to this call for funding. Their commitment is of great help and very appreciated. THANK YOU!
 
 * [swisstopo](https://www.swisstopo.admin.ch/)
-* [ALTA](https://www.alta.is/)
 * [Landesamt für Digitalisierung,  Breitband und Vermessung Bayern](https://www.ldbv.bayern.de/)
+* [ALTA](https://www.alta.is/)
