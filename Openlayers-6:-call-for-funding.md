@@ -41,5 +41,6 @@ We would like to thank our sponsors for participating to this call for funding. 
 
 * [swisstopo](https://www.swisstopo.admin.ch/)
 * [Landesamt für Digitalisierung,  Breitband und Vermessung Bayern](https://www.ldbv.bayern.de/)
+* [Ville de Nyon](https://www.nyon.ch/) USD 3,000
 * [Gaia3D](http://www.gaia3d.com) USD 1,000
 * [ALTA](https://www.alta.is/)
