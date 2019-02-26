@@ -39,10 +39,11 @@ For more information about this call for funding, please contact by mail: ol6-fu
 
 ## THANK YOU
 
-We would like to thank our sponsors for participating to this call for funding. Their commitment is of great help and very appreciated. THANK YOU!
+We would like to thank our supporters for participating to this call for funding. Their commitment is of great help and very appreciated. THANK YOU!
 
 * [swisstopo](https://www.swisstopo.admin.ch/)
 * [Landesamt für Digitalisierung,  Breitband und Vermessung Bayern](https://www.ldbv.bayern.de/)
+* [SwitzerlandMobility](https://www.schweizmobil.ch)
 * [Ville de Nyon](https://www.nyon.ch/) USD 3,000
 * [Gaia3D](http://www.gaia3d.com) USD 1,000
 * [ALTA](https://www.alta.is/)
