@@ -44,6 +44,8 @@ We would like to thank our supporters for participating to this call for funding
 * [swisstopo](https://www.swisstopo.admin.ch/)
 * [Landesamt für Digitalisierung,  Breitband und Vermessung Bayern](https://www.ldbv.bayern.de/)
 * [SwitzerlandMobility](https://www.schweizmobil.ch)
+* [Amt für Geoinformation, Kanton Thurgau](https://geoinformation.tg.ch/) CHF 5,000
 * [Ville de Nyon](https://www.nyon.ch/) USD 3,000
 * [Gaia3D](http://www.gaia3d.com) USD 1,000
+[OSGeo:UK](https://uk.osgeo.org/) USD 1,000
 * [ALTA](https://www.alta.is/)
