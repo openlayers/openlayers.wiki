@@ -43,9 +43,15 @@ We would like to thank our supporters for participating to this call for funding
 
 * [swisstopo](https://www.swisstopo.admin.ch/)
 * [Landesamt für Digitalisierung,  Breitband und Vermessung Bayern](https://www.ldbv.bayern.de/)
+* [Amt für Vermessung und Geoinformation, Kanton Schwyz](https://www.sz.ch/behoerden/vermessung-geoinformation/avg-startseite.html/72-416-414-1729)
+* [Grundbuch- und Vermessungsamt, Kanton Basel-Stadt](https://www.geo.bs.ch/)
 * [SwitzerlandMobility](https://www.schweizmobil.ch)
+* [SITN République et Canton de Neuchâtel](https://www.ne.ch/autorites/DDTE/SGRF/SITN/Pages/accueil.aspx)
+* [NIS AG](http://nis.ch/)
 * [Amt für Geoinformation, Kanton Thurgau](https://geoinformation.tg.ch/) CHF 5,000
+* [CartoJuraLéman](https://cjl.ch/)
 * [Ville de Nyon](https://www.nyon.ch/) USD 3,000
+* [City of Vevey, cartoriviera.ch](https://www.cartoriviera.ch/)
 * [Gaia3D](http://www.gaia3d.com) USD 1,000
 * [OSGeo:UK](https://uk.osgeo.org/) USD 1,000
 * [ALTA](https://www.alta.is/)
