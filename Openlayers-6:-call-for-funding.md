@@ -42,7 +42,7 @@ For more information about this call for funding, please contact by mail: ol6-fu
 We would like to thank our supporters for participating to this call for funding. Their commitment is of great help and very appreciated. THANK YOU!
 
 * [swisstopo](https://www.swisstopo.admin.ch/)
-* [Amt für Raumentwicklung, Geoinformation, Kanton Zürich](https://are.zh.ch)
+* [Amt für Raumentwicklung, Geoinformation, Kanton Zürich](http://geoinformation.zh.ch)
 * [Landesamt für Digitalisierung,  Breitband und Vermessung Bayern](https://www.ldbv.bayern.de/)
 * [Amt für Vermessung und Geoinformation, Kanton Schwyz](https://www.sz.ch/behoerden/vermessung-geoinformation/avg-startseite.html/72-416-414-1729)
 * [Grundbuch- und Vermessungsamt, Kanton Basel-Stadt](https://www.geo.bs.ch/)
