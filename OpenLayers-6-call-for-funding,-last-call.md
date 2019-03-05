@@ -1,5 +1,3 @@
-# OpenLayers 6 call for funding, last call!
-
 The OpenLayers Development Association successfully launched a fundraising campaign in December 2018 to improve the vector tiles rendering performances in Openlayers. The sums raised were impressive! A big thank you to the community for its financial commitment!
 
 ![](https://media.licdn.com/dms/image/C5612AQEVFDDFjBM76w/article-inline_image-shrink_1500_2232/0?e=1557360000&v=beta&t=VkLB1b0HfnAEK_m4dWDB9c2PvVaRlfxeIR6JXD7wcZ8)
