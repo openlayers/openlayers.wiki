@@ -1,4 +1,4 @@
-The **Openlayers Development Association<a href="#footnote1"><sup>1</sup></a>** asked the OpenLayers to publish a call for funding:
+The **Openlayers Development Association<a href="#footnote1"><sup>1</sup></a>** asked the OpenLayers project to publish a call for funding:
 <hr>
 The Openlayers project has been developed and maintained since the last major crowdfunded version 3 by dedicated companies and enthusiast developers. The project has seen numerous contributions and has achieved a major refactoring (ol5), using the new opportunities of Javascript ES6 modules. The library can now be used with your choice of ES Module bundler, and all dependencies on the Closure Compiler have been removed.
 
