@@ -1,5 +1,5 @@
-The Openlayers Development Association is launching a call for funding!
-
+The **Openlayers Development Association<a href="#footnote1"><sup>1</sup></a>** asked the OpenLayers to publish a call for funding:
+<hr>
 The Openlayers project has been developed and maintained since the last major crowdfunded version 3 by dedicated companies and enthusiast developers. The project has seen numerous contributions and has achieved a major refactoring (ol5), using the new opportunities of Javascript ES6 modules. The library can now be used with your choice of ES Module bundler, and all dependencies on the Closure Compiler have been removed.
 
 Major contributions aiming to support Vector Tiles according to the Mapbox specifications were added to the library. The advantages of Vector Tiles are significant, both in terms of data processing and from the client perspective, such as user-centric map display, performance gains and offline use.
@@ -56,3 +56,7 @@ We would like to thank our supporters for participating to this call for funding
 * [Gaia3D](http://www.gaia3d.com) USD 1,000
 * [OSGeo:UK](https://uk.osgeo.org/) USD 1,000
 * [ALTA](https://www.alta.is/)
+<hr>
+The OpenLayers project would like to thank the Openlayers Development Association for organizing this effort, and all backers for their contributions.
+<br><br>
+<a name="footnote1"><sup>1</sup></a> Not affiliated with the OpenLayers project.
