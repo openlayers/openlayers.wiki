@@ -1,3 +1,5 @@
+The **Openlayers Development Association<a href="#footnote1"><sup>1</sup></a>** asked the OpenLayers core developers to publish the following:
+<hr>
 The OpenLayers Development Association successfully launched a fundraising campaign in December 2018 to improve the vector tiles rendering performances in Openlayers. The sums raised were impressive! A big thank you to the community for its financial commitment!
 
 ![](https://media.licdn.com/dms/image/C5612AQEVFDDFjBM76w/article-inline_image-shrink_1500_2232/0?e=1557360000&v=beta&t=VkLB1b0HfnAEK_m4dWDB9c2PvVaRlfxeIR6JXD7wcZ8)
@@ -18,4 +20,7 @@ In this last call for funding, we would like to give you a chance to participate
 The funds will support interested developers to join the effort and become part of a larger community.
 
 For more information about this call for funding, please contact by mail: ol6-funding@googlegroups.com
-
+<hr>
+The OpenLayers core developers would like to thank the Openlayers Development Association for organizing this effort, and all backers for their contributions.
+<br><br>
+<a name="footnote1"><sup>1</sup></a> Not affiliated with the OpenLayers project.
