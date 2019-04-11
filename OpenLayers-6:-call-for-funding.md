@@ -50,6 +50,7 @@ We would like to thank our supporters for participating to this call for funding
 * [SITN République et Canton de Neuchâtel](https://www.ne.ch/autorites/DDTE/SGRF/SITN/Pages/accueil.aspx)
 * [NIS AG](http://nis.ch/)
 * [Amt für Geoinformation, Kanton Thurgau](https://geoinformation.tg.ch/) CHF 5,000
+* [Amt für Geoinformation, Kanton Basel-Landschaft](http://www.agi.bl.ch/) CHF 5,000
 * [CartoJuraLéman](https://cjl.ch/)
 * [Ville de Nyon](https://www.nyon.ch/) USD 3,000
 * [Ville de Vevey](http://www.vevey.ch/)
