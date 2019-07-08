@@ -65,7 +65,7 @@ Your computer with a working development setup.
 3. Kai Volland, [@KaiVolland](https://github.com/KaiVolland)
 4. Tobias Kohr
 5. Olivier Guyot, [@jahow](https://github.com/jahow) 
-6. NN
+6. Simon Seyock, [@simonseyock](https://github.com/simonseyock)
 7. NN
 8. NN
 9. NN
@@ -74,7 +74,6 @@ Your computer with a working development setup.
 ### Maybe participants
 
 * Bart van den Eijnden, [@bartvde](https://github.com/bartvde)
-* Simon Seyock, [@simonseyock](https://github.com/simonseyock)
 * Christian Mayer, [@chrismayer](https://github.com/chrismayer)
 * Frédéric Junod, [@fredj](https://github.com/fredj)
 
