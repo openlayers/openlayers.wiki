@@ -66,7 +66,7 @@ Your computer with a working development setup.
 4. Tobias Kohr
 5. Olivier Guyot, [@jahow](https://github.com/jahow) 
 6. Simon Seyock, [@simonseyock](https://github.com/simonseyock)
-7. NN
+7. Thomas Cürten
 8. NN
 9. NN
 10. Marc Jansen, [@marcjansen](https://github.com/marcjansen)
