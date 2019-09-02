@@ -24,15 +24,18 @@ Lon: 7.09703, Lat: 50.74098
 They'll be providing us with their internet-connection, their chairs, desks and couches, their whiteboards and what-not.
 
 
-## ☞ Will you attend? Hopefully! ☜
+## ☞ Want to attend? Contact us! ☜
 
 ***
 
 **If you want to take part, drop Marc Jansen an email at [`jansen at terrestris dot de`](mailto:jansen(at)terrestris(dot)de) and make sure to include your GitHub handle**
 
-We are looking forward to hearing from you!
+We are looking forward to hearing from you and hope to find a hotel for you (see below)! 
 
 ***
+
+We have organized hotels for all current sprinters, so if you decide you want to join us, we try to get you together with the rest of the group, but cannot guarantee this. Don't be afraid, we are confident we'll find a nice place for you.
+
 
 ### What costs are covered for a sprinter?
 
@@ -69,9 +72,7 @@ Your computer with a working development setup.
 |  5 | Olivier Guyot   | [@jahow](https://github.com/jahow)             | yes    |          |
 |  6 | Simon Seyock    | [@simonseyock](https://github.com/simonseyock) | no     |          |
 |  7 | Thomas Cürten   |                                                | no     |          |
-|  8 | NN              |                                                |        |          |
-|  9 | NN              |                                                |        |          |
-| 10 | Marc Jansen     | [@marcjansen](https://github.com/marcjansen)   | yes    |          |
+|  8 | Marc Jansen     | [@marcjansen](https://github.com/marcjansen)   | yes    |          |
 
 
 ### Maybe participants
