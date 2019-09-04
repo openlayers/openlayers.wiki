@@ -88,7 +88,9 @@ Your computer with a working development setup.
   * Final touches on the webgl renderer (optimizations, custom attributes?)
   * New Layer type that uses the webgl renderer with a nice API
   * Some more ideas depending on time/priority: attempt to add a webgl renderer for lines/polygons, helpers for creating fragment shaders, add x-wrapping for webgl renderer, some optimizations on the view constraints system, SVG and/or video layers, webgl renderer for tiles (for post-processing, dynamic hillshade, etc)...
-* TBD
+* Usability Improvements
+  * Documentation / website updates
+  * Support for a [user projection](https://github.com/openlayers/openlayers/pull/9846)  
 
 ## Supporters / Sponsors / Thank you / ❤
 
