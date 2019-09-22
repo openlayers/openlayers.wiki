@@ -90,7 +90,12 @@ Your computer with a working development setup.
   * Some more ideas depending on time/priority: attempt to add a webgl renderer for lines/polygons, helpers for creating fragment shaders, add x-wrapping for webgl renderer, some optimizations on the view constraints system, SVG and/or video layers, webgl renderer for tiles (for post-processing, dynamic hillshade, etc)...
 * Usability Improvements
   * Documentation / website updates
-  * Support for a [user projection](https://github.com/openlayers/openlayers/pull/9846)  
+  * Support for a [user projection](https://github.com/openlayers/openlayers/pull/9846) 
+* Tobias
+  * typescript compatibility
+  * website/apidoc usability (search)
+  * bug fixes
+  * be helpful where possible 
 
 ## Supporters / Sponsors / Thank you / ❤
 
