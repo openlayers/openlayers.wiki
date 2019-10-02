@@ -1,7 +1,5 @@
 # OpenLayers Project Steering Committee (PSC)
 
-*(see original [OL2 document](https://trac.osgeo.org/openlayers/wiki/SteeringCommittee))*
-
 ## Summary
 
 This document describes how the OpenLayers Project Steering Committee determines its membership, and makes decisions on OpenLayers project issues.
