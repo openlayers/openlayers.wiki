@@ -83,7 +83,7 @@ Propagate this change to `package-lock.json`:
 Commit and push this change:
 
     git add package.json package-lock.json
-    git commit -m "Developing on 3.1.1"
+    git commit -m "Develop on 3.1.1"
 
 Create a pull request, review the changes, and merge the branch.
 
