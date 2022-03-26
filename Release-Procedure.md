@@ -99,7 +99,7 @@ sed -i '' "s/${R1}/${R2}-dev/" package.json
 Propagate this change to `package-lock.json`:
 
 ```
-npm install
+npm ci
 ```
 
 Commit and push this change:
