@@ -43,7 +43,7 @@ sed -i '' "s/\"version\": \".*\"/\"version\": \"${R1}\"/" package.json
 To pick this change up in `package-lock.json`, run
 
 ```
-npm install
+npm ci
 ```
 
 Commit the version update and new changelog:
