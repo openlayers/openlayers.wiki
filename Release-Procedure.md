@@ -43,7 +43,7 @@ sed -i '' "s/\"version\": \".*\"/\"version\": \"${R1}\"/" package.json
 To pick this change up in `package-lock.json`, run
 
 ```
-npm ci
+npm install
 ```
 
 Commit the version update and new changelog:
@@ -99,7 +99,7 @@ sed -i '' "s/${R1}/${R2}-dev/" package.json
 Propagate this change to `package-lock.json`:
 
 ```
-npm ci
+npm install
 ```
 
 Commit and push this change:
