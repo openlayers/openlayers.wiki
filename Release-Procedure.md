@@ -73,13 +73,15 @@ git tag -a v${R1} -m "${R1}"
 git push openlayers v${R1}
 ```
 
-### Publish to npm
+### Monitor jobs and publish the draft GitHub release
 
-Run the `publish.sh` task with the version number as specified in the `package.json` (without the "v" prefix).  The `publish.sh` script makes sure that the tag name and the version in `package.json` for that tag match. This implies you have an npm user account which has the correct permissions.
+Pushing the tag will trigger a number of actions that create the [GitHub release](https://github.com/openlayers/openlayers/releases), publish the [`ol` package](https://www.npmjs.com/package/ol) to the npm registry, and update the https://openlayers.org website.  Visit the actions page and wait for the **Create Release**, **Publish Package**, and **Deploy Website** jobs to finish.
 
-```
-./tasks/publish.sh ${R1}
-```
+The **Create Release** job creates the [GitHub release](https://github.com/openlayers/openlayers/releases) in draft mode.  Edit the release to update the notes, copying from the changelog created in the previous step.
+
+The **Publish Package** job builds the [`ol` package](https://www.npmjs.com/package/ol) and publishes it to npm.  Confirm that the package is published as expected.
+
+The **Deploy Website** job pushes a commit to the [openlayers.github.io repository](https://github.com/openlayers/openlayers.github.io) that triggers a deploy of the GitHub Pages website.  This can take 15 minutes or so.  Confirm that the website looks good after the [Deploy job](https://github.com/openlayers/openlayers.github.io/actions) for the openlayers.github.io repository finishes.
 
 ### Bump the patch version number
 
@@ -93,7 +95,7 @@ Edit `package.json` and bump the patch version number, e.g.
 
 ```
 # mac flavor sed
-sed -i '' "s/${R1}/${R2}-dev/" package.json
+sed -i '' "s/\"version\": \"${R1}\"/\"version\": \"${R2}-dev\"/" package.json
 ```
 
 Propagate this change to `package-lock.json`:
@@ -107,77 +109,12 @@ Commit and push this change:
 ```
 git add package.json package-lock.json
 git commit -m "Develop on ${R2}-dev"
+git push openlayers release-v${R1}
 ```
 
 ### Merge the release branch
 
-Push the pending changes to the release branch
-
-```
-git push openlayers release-v${R1}
-```
-
 Give the pull request for the release branch a final review, and merge it into `main`.
-
-### Update website
-
-You need a local clone of the [openlayers.github.io](https://github.com/openlayers/openlayers.github.io) repo, with the `build` branch checked out.
-
-First of all make sure your `build` branch is up to date.  Note that the deploy step requires that the remote is named `origin`.
-
-```
-git checkout build
-git fetch origin
-git reset --hard origin/build
-```
-
-Edit the `package.json` page to include the version number for the latest release.
-
-```
-# mac flavor sed
-sed -i '' "s/${R0}/${R1}/" package.json
-```
-
-Update package-lock.json and dependencies.
-
-```
-npm install
-```
-
-Commit and push the change:
-```
-# commit the change
-git add package.json package-lock.json
-git commit -m "Updates for v${R1}"
-
-# push to GitHub
-git push origin build
-```
-
-Publish the release artifacts (examples and source) on the website.  In a working copy of the openlayers/openlayers.github.io:
-
-```
-# publish
-treeish=latest npm run deploy
-```
-
-(Note that the `latest` alias above will deploy the version specified in `package.json`.)
-
-If you run into ```Warning: ENFILE: file table overflow``` check out this [Stack Overflow post](http://superuser.com/questions/433746/is-there-a-fix-for-the-too-many-open-files-in-system-error-on-os-x-10-7-1) (or try `sudo launchctl limit maxfiles 2048 unlimited`).
-
-### Create release page and post archive for download
-
-Create an archive from the artifacts created by the `npm run deploy` step above.  This includes the documentation and source.
-
-```
-treeish=latest npm run zip
-```
-
-Note: we do not rely on the archive created by GitHub because it only contains the source code. Our archive includes the ol builds, the hosted examples, the generated API docs, etc.
-
-Draft a [new release](https://github.com/openlayers/openlayers/releases/new) with the latest tag. Edit the GitHub release page for the tag to include the Markdown from the changelog created above.
-
-Attach the `.zip` archive created above to the release page.
 
 ### Github issues
 
