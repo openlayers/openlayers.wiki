@@ -1,6 +1,6 @@
 ### Create a release branch
 
-The release process involves a couple changes to the repository: updating the version number in package.json and adding a changelog.  In order to make these release-related changes, create a branch in your repository clone.  Note that all the examples below use ${R1} as the release version, ${R0} as the previous release, and ${R2} as the next release.  You'll want to use the appropriate version numbers for the release you're working toward.
+The release process involves a couple changes to the repository: updating the version number in package.json and adding a changelog.  In order to make these release-related changes, create a branch in your repository clone.  Note that all the examples below use `${R1}` as the release version, `${R0}` as the previous release, and `${R2}` as the next release.  You'll want to use the appropriate version numbers for the release you're working toward.
 
 Set the R0, R1, and R2 variables.  For example:
 ```
