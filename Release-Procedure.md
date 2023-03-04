@@ -63,7 +63,7 @@ git push openlayers release-v${R1}
 
 ### Tag
 
-Tag the release:
+After CI jobs for the above pull request pass, tag the release:
 
 ```
 # tag the latest from openlayers/release-v${R1}
