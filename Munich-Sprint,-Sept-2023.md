@@ -11,3 +11,4 @@
 * Expression based styling (design and work in progress [#14780](https://github.com/openlayers/openlayers/pull/14780))
 * Efficient internal feature/geometry representation
 * Distribution of loading/parsing/rendering work between main and worker threads
+* Simplified loader API for image/tile sources ([#14945](https://github.com/openlayers/openlayers/pull/14945) and [#14262](https://github.com/openlayers/openlayers/pull/14262))
