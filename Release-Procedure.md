@@ -132,8 +132,8 @@ OpenLayers v${R1} is out! Thanks to everyone who contributed. https://github.com
 For a patch release, the process is basically the same as for a minor release.  The significant difference is that you want to create a new branch from the minor tag.  For example:
 
 ```
-git remote update
-git checkout -b release-v3.20.1 origin/v3.20.0
+git fetch --tags --prune openlayers
+git checkout -b release-v3.20.1 v3.20.0
 ```
 
 Next, you want to cherry pick commits that fix regressions in the minor release.
