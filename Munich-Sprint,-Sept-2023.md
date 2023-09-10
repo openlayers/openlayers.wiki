@@ -3,6 +3,13 @@
 * Location: [Munich Camptocamp office](https://www.camptocamp.com/munich)
 * Dates: 2023-09-11 - 2023-09-14
 
+# Participants
+
+- Guillaume Beraudo
+- Olivia Guyot
+- Andreas Hocevar
+- Tim Schaub
+
 # Work Topics
 
 (We'll start with a flat list of ideas, then organize into groups or add more structure)
