@@ -11,7 +11,7 @@ With the introduction of WebGL rendering, OpenLayers gets a new styling language
 The OpenLayers website provides several learning and reference resources, including quick-start guides, API documentation and an examples gallery. Recently, the included type definitions have become another important resource. Keeping these up-to-date and improving them ensures that beginners and developers can work with the library in an efficient way.
 
 ## Code maintenance
-OpenLayers is a community project, with a significant of code by occasional contributors. Reviewing pull requests, increasing test coverage, fixing bugs and modernising build tools and language features are time consuming tasks that are usually not backed by companies. Your contribution supports developers to get compensated for at least some of the day-to-day work that keeps the wheels of OpenLayers spinning.
+OpenLayers is a community project, with a significant amount of code written by occasional contributors. Reviewing pull requests, increasing test coverage, fixing bugs and modernising build tools and language features are time consuming tasks that are usually not backed by companies. Your contribution supports developers to get compensated for at least some of the day-to-day work that keeps the wheels of OpenLayers spinning.
 
 ## Releases
 Releases are published on a regular basis. Curated release and upgrade notes help uses decide if they want to upgrade, and which changes are required in applications that use the library.
