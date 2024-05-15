@@ -75,7 +75,7 @@ git push openlayers v${R1}
 
 ### Monitor jobs and publish the draft GitHub release
 
-Pushing the tag will trigger a number of actions that create the [GitHub release](https://github.com/openlayers/openlayers/releases), publish the [`ol` package](https://www.npmjs.com/package/ol) to the npm registry, and update the https://openlayers.org website.  Visit the actions page and wait for the **Create Release**, **Publish Package**, and **Deploy Website** jobs to finish.
+Pushing the tag will trigger a number of actions that create the [GitHub release](https://github.com/openlayers/openlayers/releases), publish the [`ol` package](https://www.npmjs.com/package/ol) to the npm registry, and update the https://openlayers.org website.  Visit [the actions page](https://github.com/openlayers/openlayers/actions) and wait for the **Create Release**, **Publish Package**, and **Deploy Website** jobs to finish.
 
 The **Create Release** job creates the [GitHub release](https://github.com/openlayers/openlayers/releases) in draft mode.  Edit the release to update the notes, copying from the changelog created in the previous step.
 
