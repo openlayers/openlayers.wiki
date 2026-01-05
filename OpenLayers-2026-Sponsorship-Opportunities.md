@@ -25,9 +25,9 @@ For major library changes, developers gather in person at code sprints. In addit
 ## Outreach
 OpenLayers committers present workshops and talks at relevant conferences, like FOSS4G and their local events. Your financial contribution is used to cover preparation time, travel and accommodation costs that are not backed by a company.
 
-# OSGeo budget 2025
+# OSGeo budget 2026
 
-For 2025, the OpenLayers project requests a total budget of 3,000 USD from OSGeo.
+For 2026, the OpenLayers project requests a total budget of 3,000 USD from OSGeo.
 
 This is intended to cover:
 
